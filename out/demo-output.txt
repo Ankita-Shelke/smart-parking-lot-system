@@ -1,0 +1,18 @@
+==== SCENARIO 1: Basic check-in / check-out with fee ====
+Total capacity : 12
+Available (all): 12
+Available (CAR): 6
+Checked in     : Ticket{9821ea6e, KA-01-AB-1234 @ F0-C0, ACTIVE}
+Available (all): 11
+Checked out    : Ticket{9821ea6e, KA-01-AB-1234 @ F0-C0, PAID, fee=65.00}
+Stay duration  : 135 min
+Fee charged    : $65.00  (base 5.00 + 3h * 20.00 = 65.00 expected)
+Bike checked in: Ticket{b26af4f1, KA-05-ZZ-9999 @ F0-M0, ACTIVE}  (spot type=MOTORCYCLE)
+Overflow bus   : correctly rejected -> No available spot for BUS
+
+==== SCENARIO 2: Concurrent check-ins ====
+Attempts       : 50
+Granted        : 10
+Rejected (full): 40
+Distinct spots : 10  (OK, no double-booking)
+Free after     : 0

@@ -1,0 +1,14 @@
+src/main/java/com/parkinglot/demo/ParkingLotDemo.java
+src/main/java/com/parkinglot/enums/SpotType.java
+src/main/java/com/parkinglot/enums/TicketStatus.java
+src/main/java/com/parkinglot/enums/VehicleType.java
+src/main/java/com/parkinglot/exception/InvalidTicketException.java
+src/main/java/com/parkinglot/exception/ParkingException.java
+src/main/java/com/parkinglot/exception/ParkingFullException.java
+src/main/java/com/parkinglot/model/Floor.java
+src/main/java/com/parkinglot/model/ParkingSpot.java
+src/main/java/com/parkinglot/model/Ticket.java
+src/main/java/com/parkinglot/model/Vehicle.java
+src/main/java/com/parkinglot/service/ParkingLot.java
+src/main/java/com/parkinglot/strategy/FeeStrategy.java
+src/main/java/com/parkinglot/strategy/HourlyRateFeeStrategy.java
